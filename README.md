@@ -1,10 +1,10 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,35:4F46E5,70:7C3AED,100:06B6D4&height=240&section=header&text=Shafiq%20Islam&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Solution%20Architect&descAlignY=62&descSize=22&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,35:4F46E5,70:7C3AED,100:06B6D4&height=240&section=header&text=Shafiq%20Islam&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=From%20Architecture%20to%20Implementation&descAlignY=62&descSize=22&animation=fadeIn" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=750&lines=Enterprise+Architecture;Cloud+Architecture;Security+%26+Identity;AI+%26+Generative+AI;Enterprise+Integration" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=750&lines=Enterprise+Architecture;Solutions+Architecture;Cloud+Architecture;Security+%26+Identity;AI+%26+Generative+AI;Enterprise+Integration" />
 
 <br/><br/>
 
