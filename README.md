@@ -267,15 +267,11 @@ Cloud · Security · Identity · AI · Integration
 
 <div align="center">
 
-<h2>🧰 Technology</h2>
+<h2>🧰 Technologies</h2>
 
 <br/>
 
 <img src="https://skillicons.dev/icons?i=aws,java,spring,docker,kubernetes,terraform,typescript,python,git,github" />
-
-<br/><br/>
-
-<code>AWS</code> <code>Docker</code> <code>Terraform</code> <code>CDK</code> <code>Security</code> <code>API</code> <code>SageMaker</code> <code>Bedrock</code> <code>RAG</code> <code>Containers</code> <code>OAuth2</code> <code>Java</code> <code>Spring</code>
 
 </div>
 
