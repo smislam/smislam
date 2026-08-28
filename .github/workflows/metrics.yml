@@ -9,7 +9,6 @@ jobs:
 metrics:
 runs-on: ubuntu-latest
 
-```
 permissions:
   contents: write
 
@@ -25,4 +24,3 @@ steps:
       plugin_languages_limit: 8
       plugin_repositories: yes
       plugin_repositories_pinned: 6
-```
