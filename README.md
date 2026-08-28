@@ -242,15 +242,17 @@ The best decisions balance business needs, technical constraints, and stakeholde
 
 <td width="50%" align="center" valign="top">
 
-<h2>📊 GitHub</h2>
+<h2>📊 Engineering Footprint</h2>
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=smislam&show_icons=true&hide_border=true&bg_color=00000000&title_color=7C3AED&icon_color=06B6D4&text_color=94A3B8&include_all_commits=true" />
+<img src="https://github.com/smislam/smislam/blob/main/github-metrics.svg" />
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=smislam&bg_color=00000000&color=06B6D4&line=7C3AED&point=F59E0B&area=true&hide_border=true" />
+<em>
+Cloud · Security · Identity · AI · Integration
+</em>
 
 </td>
 
